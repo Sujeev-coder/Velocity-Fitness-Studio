@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Fitness Studio | Premium Gym in Hyderabad</title>
+  <meta name="description" content="Velocity Fitness Studio in Srinagar Colony, Hyderabad offers elite trainers, premium equipment, and personalized transformation plans.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050608;
+      --bg-soft: #0d1016;
+      --panel: rgba(14, 18, 28, 0.72);
+      --panel-solid: #111522;
+      --line: rgba(255, 255, 255, 0.09);
+      --text: #f5f7fb;
+      --muted: #9faabe;
+      --blue: #1f9dff;
+      --blue-soft: rgba(31, 157, 255, 0.18);
+      --orange: #ff7a18;
+      --orange-soft: rgba(255, 122, 24, 0.18);
+      --gradient: linear-gradient(120deg, #1f9dff 0%, #72d1ff 35%, #ff7a18 100%);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+      --radius-lg: 30px;
+      --radius-md: 22px;
+      --radius-sm: 16px;
+      --max-width: 1180px;
+      --header-height: 78px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(31, 157, 255, 0.18), transparent 24%),
+        radial-gradient(circle at 15% 20%, rgba(255, 122, 24, 0.13), transparent 20%),
+        linear-gradient(180deg, #050608 0%, #070a11 36%, #050608 100%);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 130px 130px;
+      mask-image: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 80%);
+      z-index: -2;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 6rem 0;
+      position: relative;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #d6ebff;
+      margin-bottom: 1rem;
+    }
+
+    .section-tag::before {
+      content: "";
+      width: 42px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--orange), transparent);
+    }
+
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-head h2 {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.08;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .glass {
+      background: var(--panel);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-header.scrolled {
+      background: rgba(5, 6, 8, 0.84);
+      border-color: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    .nav-wrap {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, rgba(31, 157, 255, 0.2), rgba(255, 122, 24, 0.26));
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 30px rgba(31, 157, 255, 0.22);
+      overflow: hidden;
+    }
+
+    .brand-mark span {
+      font-size: 1.1rem;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      color: #e8edf7;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.35rem;
+      width: 100%;
+      height: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      background: var(--gradient);
+      transition: transform 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .btn {
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.95rem 1.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: linear-gradient(120deg, rgba(31, 157, 255, 0.95), rgba(255, 122, 24, 0.95));
+      box-shadow:
+        0 14px 28px rgba(31, 157, 255, 0.24),
+        0 0 30px rgba(255, 122, 24, 0.18);
+    }
+
+    .btn-primary:hover {
+      box-shadow:
+        0 18px 34px rgba(31, 157, 255, 0.28),
+        0 0 40px rgba(255, 122, 24, 0.26);
+    }
+
+    .btn-secondary {
+      color: #f5f7fb;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.26rem;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: #fff;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding-top: calc(var(--header-height) + 1rem);
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(5, 6, 8, 0.9) 0%, rgba(5, 6, 8, 0.68) 45%, rgba(5, 6, 8, 0.58) 100%),
+        radial-gradient(circle at top left, rgba(31, 157, 255, 0.26), transparent 28%),
+        radial-gradient(circle at 85% 20%, rgba(255, 122, 24, 0.18), transparent 24%),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1800&q=80") center/cover;
+      transform: scale(1.08);
+      will-change: transform;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 160px;
+      background: linear-gradient(180deg, rgba(5, 6, 8, 0), rgba(5, 6, 8, 1));
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      width: min(760px, 100%);
+      padding: 4rem 0 5.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: #d9e8f8;
+      font-size: 0.88rem;
+      margin-bottom: 1.35rem;
+      backdrop-filter: blur(10px);
+    }
+
+    .eyebrow strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(3rem, 7vw, 6.2rem);
+      line-height: 0.96;
+      letter-spacing: -0.04em;
+      margin-bottom: 1.2rem;
+      max-width: 10ch;
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.22rem);
+      color: #d7e0ee;
+      max-width: 610px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 760px;
+    }
+
+    .hero-points li {
+      padding: 1rem 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      color: #d6deeb;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+    }
+
+    .hero-points strong {
+      display: block;
+      font-size: 1.2rem;
+      color: #fff;
+      margin-bottom: 0.2rem;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 2rem;
+      right: clamp(1rem, 4vw, 3rem);
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: #d6deeb;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.72rem;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+
+    .scroll-indicator span {
+      width: 1px;
+      height: 85px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.8));
+      position: relative;
+      overflow: hidden;
+    }
+
+    .scroll-indicator span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -40px;
+      width: 100%;
+      height: 40px;
+      background: linear-gradient(180deg, rgba(31, 157, 255, 0), rgba(31, 157, 255, 1), rgba(255, 122, 24, 1));
+      animation: scrollLine 2.2s infinite;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.2rem;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      min-height: 520px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-image img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-image::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 42%;
+      background: linear-gradient(180deg, transparent, rgba(5, 6, 8, 0.82));
+    }
+
+    .about-badge {
+      position: absolute;
+      left: 1.4rem;
+      right: 1.4rem;
+      bottom: 1.4rem;
+      padding: 1rem 1.2rem;
+      border-radius: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 1;
+    }
+
+    .about-badge strong {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.3rem;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .about-list {
+      display: grid;
+      gap: 1rem;
+      margin: 2rem 0 2.2rem;
+    }
+
+    .about-list li,
+    .why-list li {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem 1.1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      flex: 0 0 50px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(31, 157, 255, 0.18), rgba(255, 122, 24, 0.12));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #fff;
+    }
+
+    .icon-box svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+    }
+
+    .about-list h3,
+    .why-list h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .about-list p,
+    .why-list p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .stats-strip {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .stats-strip article {
+      padding: 1.3rem 1.2rem;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .stats-strip strong {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.8rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .service-card {
+      position: relative;
+      padding: 1.6rem;
+      border-radius: 26px;
+      overflow: hidden;
+      transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+      min-height: 260px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      isolation: isolate;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      z-index: -2;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      inset: auto -20% -45% auto;
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(circle, rgba(31, 157, 255, 0.3), transparent 60%);
+      z-index: -1;
+      transition: transform 0.35s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(255, 255, 255, 0.16);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.34);
+    }
+
+    .service-card:hover::after {
+      transform: scale(1.16);
+    }
+
+    .service-card .icon-box {
+      margin-bottom: auto;
+    }
+
+    .service-card h3 {
+      font-size: 1.08rem;
+      margin: 1.3rem 0 0.5rem;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .why-wrap {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .why-panel {
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at top right, rgba(31, 157, 255, 0.22), transparent 25%),
+        radial-gradient(circle at 20% 80%, rgba(255, 122, 24, 0.2), transparent 24%);
+      pointer-events: none;
+    }
+
+    .rating-card {
+      padding: 2.1rem;
+      border-radius: 28px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03)),
+        rgba(8, 10, 16, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .rating-card .score {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(3.2rem, 8vw, 5rem);
+      line-height: 1;
+      margin-bottom: 0.7rem;
+    }
+
+    .stars {
+      color: #ffd166;
+      letter-spacing: 0.14em;
+      margin-bottom: 1rem;
+    }
+
+    .why-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1rem;
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      min-height: 240px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #0a0d14;
+    }
+
+    .gallery-card:nth-child(1) { grid-column: span 5; }
+    .gallery-card:nth-child(2) { grid-column: span 3; }
+    .gallery-card:nth-child(3) { grid-column: span 4; }
+    .gallery-card:nth-child(4) { grid-column: span 4; }
+    .gallery-card:nth-child(5) { grid-column: span 5; }
+    .gallery-card:nth-child(6) { grid-column: span 3; }
+
+    .gallery-card img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5, 6, 8, 0.02), rgba(5, 6, 8, 0.45));
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .testimonials-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: 34px;
+      padding: 2rem;
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform 0.55s ease;
+      will-change: transform;
+    }
+
+    .testimonial-slide {
+      min-width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 0.9fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .testimonial-copy {
+      padding: 2rem;
+    }
+
+    .quote-mark {
+      font-family: "Montserrat", sans-serif;
+      font-size: 5rem;
+      line-height: 0.8;
+      color: rgba(31, 157, 255, 0.7);
+      margin-bottom: 1rem;
+    }
+
+    .testimonial-copy p {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: #e8eff8;
+      margin-bottom: 1.4rem;
+    }
+
+    .testimonial-copy strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .testimonial-copy span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .testimonial-media {
+      min-height: 360px;
+      border-radius: 28px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .testimonial-media img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slider-controls {
+      margin-top: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .slider-buttons {
+      display: flex;
+      gap: 0.8rem;
+    }
+
+    .slider-btn {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+
+    .slider-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .slider-dots {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .slider-dots button {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 0;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.18);
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .slider-dots button.active {
+      background: linear-gradient(120deg, var(--blue), var(--orange));
+      transform: scale(1.15);
+      box-shadow: 0 0 18px rgba(31, 157, 255, 0.4);
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    .plan-card {
+      padding: 2rem;
+      border-radius: 30px;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        rgba(12, 15, 23, 0.72);
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .plan-card.popular {
+      border-color: rgba(31, 157, 255, 0.3);
+      box-shadow: 0 24px 50px rgba(7, 18, 34, 0.45), 0 0 40px rgba(31, 157, 255, 0.12);
+    }
+
+    .plan-badge {
+      display: inline-flex;
+      padding: 0.5rem 0.85rem;
+      border-radius: 999px;
+      background: linear-gradient(120deg, rgba(31, 157, 255, 0.18), rgba(255, 122, 24, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 1.1rem;
+    }
+
+    .plan-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .plan-price {
+      font-family: "Montserrat", sans-serif;
+      font-size: 3rem;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .plan-price span {
+      font-size: 1rem;
+      color: var(--muted);
+      font-family: "Poppins", sans-serif;
+    }
+
+    .plan-features {
+      display: grid;
+      gap: 0.8rem;
+      color: var(--muted);
+      margin: 1.5rem 0 2rem;
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .plan-features li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(120deg, var(--blue), var(--orange));
+      box-shadow: 0 0 14px rgba(31, 157, 255, 0.3);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 1.2rem;
+      align-items: stretch;
+    }
+
+    .contact-card,
+    .contact-form {
+      padding: 2rem;
+      border-radius: 30px;
+    }
+
+    .contact-card {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .contact-block {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding-bottom: 1.2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .contact-block:last-of-type {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-block h3 {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-block p,
+    .contact-block a {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .map-frame {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      min-height: 260px;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 260px;
+      border: 0;
+      filter: grayscale(1) invert(0.92) contrast(1.2);
+    }
+
+    .contact-form form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.04);
+      color: #fff;
+      border-radius: 18px;
+      padding: 1rem 1.05rem;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .contact-form textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: rgba(31, 157, 255, 0.45);
+      background: rgba(255, 255, 255, 0.06);
+      box-shadow: 0 0 0 4px rgba(31, 157, 255, 0.12);
+    }
+
+    .footer {
+      padding: 2.3rem 0 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(0, 0, 0, 0.18);
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links,
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .social-link {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .social-link svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 1.4rem;
+      bottom: 1.4rem;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 0;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(120deg, rgba(31, 157, 255, 0.92), rgba(255, 122, 24, 0.92));
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.32);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+      z-index: 999;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+
+    .hero .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+
+    @keyframes scrollLine {
+      0% { transform: translateY(0); opacity: 0; }
+      25% { opacity: 1; }
+      100% { transform: translateY(130px); opacity: 0; }
+    }
+
+    @media (max-width: 1100px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .testimonial-slide,
+      .contact-grid,
+      .why-wrap,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image {
+        min-height: 420px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      :root {
+        --header-height: 72px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links,
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .nav-links.open {
+        position: absolute;
+        top: calc(100% + 0.8rem);
+        left: 1rem;
+        right: 1rem;
+        display: grid;
+        gap: 0.5rem;
+        padding: 1rem;
+        border-radius: 24px;
+        background: rgba(8, 10, 16, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(18px);
+      }
+
+      .nav-links.open a {
+        padding: 0.85rem 0.2rem;
+      }
+
+      .nav-actions {
+        margin-left: auto;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-bottom: 5rem;
+      }
+
+      .hero-points,
+      .plans-grid,
+      .stats-strip,
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-card:nth-child(n) {
+        grid-column: span 1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 4.8rem 0;
+      }
+
+      .container {
+        width: min(var(--max-width), calc(100% - 1.25rem));
+      }
+
+      .hero-content {
+        padding: 3rem 0 4.6rem;
+      }
+
+      .eyebrow {
+        font-size: 0.78rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .scroll-indicator {
+        display: none;
+      }
+
+      .about-badge,
+      .testimonials-wrap,
+      .contact-card,
+      .contact-form,
+      .why-panel,
+      .plan-card {
+        padding: 1.4rem;
+      }
+
+      .testimonial-copy {
+        padding: 0;
+      }
+
+      .testimonial-media {
+        min-height: 260px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Velocity Fitness Studio home">
+        <span class="brand-mark"><span>V</span></span>
+        <span>Velocity Fitness Studio</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="#plans">Memberships</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" id="heroParallax" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow reveal is-visible">
+            <strong>4.5 Star Rated</strong>
+            <span>108 reviews • Srinagar Colony, Hyderabad</span>
+          </div>
+          <h1 class="reveal is-visible delay-1">Transform Your Body at <span class="gradient-text">Velocity Fitness</span></h1>
+          <p class="reveal is-visible delay-2">Elite Trainers. Premium Equipment. Real Results. Train in a luxury performance space designed to turn consistency into confidence.</p>
+          <div class="hero-actions reveal is-visible delay-3">
+            <a href="#plans" class="btn btn-primary">Join Now</a>
+            <a href="#contact" class="btn btn-secondary">Book Free Trial</a>
+          </div>
+          <ul class="hero-points reveal is-visible delay-4">
+            <li><strong>Mahesh</strong> Precision coaching for strength and posture</li>
+            <li><strong>Srikanth</strong> Fat-loss programs built around your routine</li>
+            <li><strong>Vamsi</strong> Conditioning sessions for sustainable performance</li>
+          </ul>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">Scroll<span></span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80" alt="Athlete training with battle ropes in a premium gym">
+            <div class="about-badge glass">
+              <div>
+                <strong>Premium Training</strong>
+                <span>Results-driven sessions with expert guidance</span>
+              </div>
+              <div>
+                <strong>Since Day One</strong>
+                <span>Performance, recovery, and confidence in one place</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal delay-1">
+            <div class="section-tag">About Velocity</div>
+            <div class="section-head">
+              <h2>Built for people who want <span class="gradient-text">serious transformation</span> in a polished environment.</h2>
+              <p>Velocity Fitness Studio combines sharp coaching, modern equipment, and personalized planning so every member trains with clarity. Whether you're starting fresh or leveling up, we help you move better, lift stronger, and stay consistent.</p>
+            </div>
+
+            <ul class="about-list">
+              <li>
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2l2.8 5.7L21 8.6l-4.5 4.4 1.1 6.2L12 16.4 6.4 19.2 7.5 13 3 8.6l6.2-.9L12 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Certified Trainers</h3>
+                  <p>Experienced coaches who correct form, build confidence, and tailor progress to your body and goals.</p>
+                </div>
+              </li>
+              <li>
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19h16"></path>
+                    <path d="M7 16l3-8 4 5 3-7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Personalized Plans</h3>
+                  <p>Structured weight loss, muscle gain, and conditioning plans designed around your schedule and target outcomes.</p>
+                </div>
+              </li>
+              <li>
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 8h12"></path>
+                    <path d="M4 12h16"></path>
+                    <path d="M7 16h10"></path>
+                    <circle cx="4" cy="8" r="2"></circle>
+                    <circle cx="20" cy="8" r="2"></circle>
+                    <circle cx="2" cy="12" r="2"></circle>
+                    <circle cx="22" cy="12" r="2"></circle>
+                    <circle cx="7" cy="16" r="2"></circle>
+                    <circle cx="17" cy="16" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Modern Equipment</h3>
+                  <p>Train with clean, high-performance machines and functional zones that support strength, cardio, and mobility.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="stats-strip">
+              <article class="reveal">
+                <strong>108+</strong>
+                <span>member reviews and growing</span>
+              </article>
+              <article class="reveal delay-1">
+                <strong>5 Days</strong>
+                <span>of high-energy weekly training formats</span>
+              </article>
+              <article class="reveal delay-2">
+                <strong>1 Goal</strong>
+                <span>lasting physical and mental momentum</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-tag">Services</div>
+          <h2>Five focused pathways to <span class="gradient-text">results that stick</span>.</h2>
+          <p>Every service is designed to feel premium, coached, and personal so members can progress with confidence instead of guessing their way through the gym floor.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 10h4l2-3 4 10 2-3h4"></path>
+              </svg>
+            </div>
+            <h3>Personal Training</h3>
+            <p>One-to-one coaching with strict attention to technique, accountability, and measurable progression.</p>
+          </article>
+
+          <article class="service-card glass reveal delay-1">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18"></path>
+                <path d="M8 7c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4z"></path>
+                <path d="M5 18c1.5-2 4.1-3 7-3s5.5 1 7 3"></path>
+              </svg>
+            </div>
+            <h3>Weight Loss Programs</h3>
+            <p>Fat-loss routines combining smart training volume, consistency, and habit-based coaching.</p>
+          </article>
+
+          <article class="service-card glass reveal delay-2">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h4"></path>
+                <path d="M17 12h4"></path>
+                <path d="M7 9v6"></path>
+                <path d="M17 9v6"></path>
+                <path d="M9 10.5h6"></path>
+                <path d="M9 13.5h6"></path>
+              </svg>
+            </div>
+            <h3>Strength &amp; Conditioning</h3>
+            <p>Build power, endurance, and performance with structured lifting and athletic conditioning blocks.</p>
+          </article>
+
+          <article class="service-card glass reveal delay-3">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 5c0 3 1 5 4 5s4-2 4-5"></path>
+                <path d="M4 19c0-3 2.7-5 8-5s8 2 8 5"></path>
+              </svg>
+            </div>
+            <h3>Yoga &amp; Flexibility</h3>
+            <p>Mobility-driven sessions that improve recovery, posture, breath control, and day-to-day movement quality.</p>
+          </article>
+
+          <article class="service-card glass reveal delay-4">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 5h12"></path>
+                <path d="M7 10h10"></path>
+                <path d="M8 15h8"></path>
+                <path d="M9 19h6"></path>
+              </svg>
+            </div>
+            <h3>Nutrition Guidance</h3>
+            <p>Simple food strategies that support muscle gain, energy, recovery, and long-term body composition goals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="why-wrap">
+          <div class="why-panel glass reveal">
+            <div class="section-tag">Why Choose Us</div>
+            <div class="rating-card">
+              <div class="score gradient-text">4.5</div>
+              <div class="stars">★★★★★</div>
+              <p>Trusted by members across Srinagar Colony for clean facilities, attentive trainers, and transformation-focused coaching.</p>
+            </div>
+          </div>
+
+          <div class="reveal delay-1">
+            <div class="section-head">
+              <h2>The premium gym experience that feels <span class="gradient-text">welcoming, expert, and consistent</span>.</h2>
+              <p>Velocity Fitness Studio is designed to remove friction. You walk in, know what to do, get coached well, and leave feeling stronger every time.</p>
+            </div>
+
+            <ul class="why-list">
+              <li class="reveal">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2l2.4 4.9L20 7.8l-4 3.9.9 5.5L12 14.7 7.1 17.2 8 11.7 4 7.8l5.6-.9L12 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>4.5 Rating with 108 Reviews</h3>
+                  <p>Members consistently call out the studio’s coaching quality, environment, and visible physical results.</p>
+                </div>
+              </li>
+              <li class="reveal delay-1">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="10" cy="7" r="4"></circle>
+                    <path d="M20 8v6"></path>
+                    <path d="M23 11h-6"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Expert Trainers: Mahesh, Srikanth, Vamsi</h3>
+                  <p>Each trainer brings a different strength, from transformation coaching to recovery-aware strength programming.</p>
+                </div>
+              </li>
+              <li class="reveal delay-2">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-6 9 6v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
+                    <path d="M9 22V12h6v10"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Clean &amp; Well-Maintained Gym</h3>
+                  <p>Neat layouts, sanitized equipment, and an upscale training floor that always feels ready for your next session.</p>
+                </div>
+              </li>
+              <li class="reveal delay-3">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 10h10"></path>
+                    <path d="M8 14h8"></path>
+                    <path d="M12 18c4.4 0 8-2.7 8-6s-3.6-6-8-6-8 2.7-8 6 3.6 6 8 6z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Friendly Environment</h3>
+                  <p>Supportive energy, clear guidance, and a culture that helps beginners and regulars train without intimidation.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-tag">Gallery</div>
+          <h2>Moments of intensity, discipline, and <span class="gradient-text">high-performance training</span>.</h2>
+          <p>Every corner of Velocity is built to feel motivating, polished, and serious about your progress. Explore the atmosphere before you step in.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80" alt="Modern gym interior with equipment">
+          </figure>
+          <figure class="gallery-card reveal delay-1">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Close-up of dumbbells in a gym">
+          </figure>
+          <figure class="gallery-card reveal delay-2">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=80" alt="Woman performing strength workout">
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1000&q=80" alt="Athlete training on battle ropes">
+          </figure>
+          <figure class="gallery-card reveal delay-1">
+            <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=1200&q=80" alt="Personal trainer assisting a client">
+          </figure>
+          <figure class="gallery-card reveal delay-2">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Woman stretching and training in a studio">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-tag">Testimonials</div>
+          <h2>Real stories from members who chose <span class="gradient-text">consistency over excuses</span>.</h2>
+          <p>These reviews reflect what Velocity is known for: attentive trainers, practical plans, and progress that feels personal.</p>
+        </div>
+
+        <div class="testimonials-wrap glass reveal">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-slide">
+              <div class="testimonial-copy">
+                <div class="quote-mark">“</div>
+                <p>Mahesh made every workout feel purposeful. My form improved fast, my energy came back, and for the first time I actually looked forward to training. The coaching here feels personal and premium.</p>
+                <strong>Devender Rao</strong>
+                <span>Trained with Mahesh</span>
+              </div>
+              <div class="testimonial-media">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="High-energy gym workout">
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-copy">
+                <div class="quote-mark">“</div>
+                <p>My transformation journey felt realistic here. The trainers kept me motivated, fixed my routine, and helped me stay consistent without crash methods. I feel stronger, lighter, and far more confident.</p>
+                <strong>Nani Yadav</strong>
+                <span>Transformation journey</span>
+              </div>
+              <div class="testimonial-media">
+                <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=1200&q=80" alt="Woman doing fitness training with focus">
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-copy">
+                <div class="quote-mark">“</div>
+                <p>I joined to correct muscle imbalance and recurring discomfort. The team adjusted exercises carefully, built my strength back evenly, and made recovery feel structured instead of frustrating.</p>
+                <strong>Akshaj Iruvanti</strong>
+                <span>Muscle imbalance recovery</span>
+              </div>
+              <div class="testimonial-media">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80" alt="Man lifting weights in a premium training facility">
+              </div>
+            </article>
+          </div>
+
+          <div class="slider-controls">
+            <div class="slider-dots" id="sliderDots" aria-label="Testimonial navigation">
+              <button class="active" data-slide="0" aria-label="View testimonial 1"></button>
+              <button data-slide="1" aria-label="View testimonial 2"></button>
+              <button data-slide="2" aria-label="View testimonial 3"></button>
+            </div>
+
+            <div class="slider-buttons">
+              <button class="slider-btn" id="prevSlide" aria-label="Previous testimonial">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 18l-6-6 6-6"></path>
+                </svg>
+              </button>
+              <button class="slider-btn" id="nextSlide" aria-label="Next testimonial">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18l6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-tag">Membership Plans</div>
+          <h2>Pick the plan that matches your pace, then build <span class="gradient-text">momentum that lasts</span>.</h2>
+          <p>Flexible membership tiers make it easy to start with intent and move into more personalized support as your goals grow.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card reveal">
+            <div class="plan-badge">Basic</div>
+            <h3>Essential Access</h3>
+            <div class="plan-price">₹1,999 <span>/ month</span></div>
+            <p>For members who want premium equipment and a focused environment.</p>
+            <ul class="plan-features">
+              <li>Gym floor access</li>
+              <li>Intro fitness assessment</li>
+              <li>Standard workout guidance</li>
+              <li>Locker room access</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Basic</a>
+          </article>
+
+          <article class="plan-card popular reveal delay-1">
+            <div class="plan-badge">Most Popular</div>
+            <h3>Standard Plus</h3>
+            <div class="plan-price">₹3,499 <span>/ month</span></div>
+            <p>Ideal for consistent members who want coaching, structure, and faster visible progress.</p>
+            <ul class="plan-features">
+              <li>Everything in Basic</li>
+              <li>Monthly progress tracking</li>
+              <li>Trainer-led program updates</li>
+              <li>Nutrition guidance support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Standard</a>
+          </article>
+
+          <article class="plan-card reveal delay-2">
+            <div class="plan-badge">Premium</div>
+            <h3>Elite Transformation</h3>
+            <div class="plan-price">₹5,999 <span>/ month</span></div>
+            <p>High-touch coaching for body recomposition, recovery support, and accelerated transformation.</p>
+            <ul class="plan-features">
+              <li>Everything in Standard</li>
+              <li>Dedicated personal trainer slots</li>
+              <li>Customized transformation plan</li>
+              <li>Priority scheduling assistance</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-tag">Location &amp; Contact</div>
+          <h2>Visit the studio, feel the energy, and <span class="gradient-text">book your free trial</span>.</h2>
+          <p>Velocity Fitness Studio is centrally located in Srinagar Colony, Hyderabad, making it easy to train before work, after hours, or whenever your schedule opens up.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card glass reveal">
+            <div class="contact-block">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>Address</h3>
+                <p>5th Floor, Srinagar Colony Main Rd, Hyderabad</p>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.8L7.7 9.8a16 16 0 0 0 6.5 6.5l1.3-1.3a2 2 0 0 1 1.8-.6l3 .5a2 2 0 0 1 1.7 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:08309687010">083096 87010</a>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16v16H4z"></path>
+                  <path d="M4 8l8 5 8-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Hours</h3>
+                <p>Mon - Sat: 5:30 AM to 10:00 PM</p>
+              </div>
+            </div>
+
+            <div class="map-frame">
+              <iframe title="Velocity Fitness Studio location on Google Maps" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=5th%20Floor%2C%20Srinagar%20Colony%20Main%20Rd%2C%20Hyderabad&z=15&output=embed"></iframe>
+            </div>
+          </div>
+
+          <div class="contact-form glass reveal delay-1">
+            <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Start Your Trial Session</h3>
+            <p style="color: var(--muted); margin-bottom: 1.4rem;">Drop your details and the Velocity team can help you schedule a free trial or recommend the best membership plan.</p>
+
+            <form>
+              <input type="text" name="name" placeholder="Your Name" aria-label="Your Name">
+              <input type="email" name="email" placeholder="Your Email" aria-label="Your Email">
+              <textarea name="message" placeholder="Tell us about your fitness goal" aria-label="Tell us about your fitness goal"></textarea>
+              <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: 0.4rem;">
+          <span class="brand-mark"><span>V</span></span>
+          <span>Velocity Fitness Studio</span>
+        </div>
+        <p style="color: var(--muted); max-width: 420px;">Luxury training energy, smart coaching, and a supportive studio environment in Srinagar Colony, Hyderabad.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7zm10.2 1.4a1.2 1.2 0 1 1-1.2 1.2 1.2 1.2 0 0 1 1.2-1.2zM12 7a5 5 0 1 1-5 5 5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 1 0 14.8 12 2.8 2.8 0 0 0 12 9.2z"></path>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24">
+            <path d="M13.5 22v-8.1h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6H17V4.1c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.4H8v3.2h2.6V22z"></path>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.8 31.8 0 0 0 0 12a31.8 31.8 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.8 31.8 0 0 0 24 12a31.8 31.8 0 0 0-.5-5.8zM9.6 15.7V8.3l6.4 3.7z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="container" style="margin-top: 1.4rem;">
+      <p style="color: var(--muted); font-size: 0.92rem;">© 2026 Velocity Fitness Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5"></path>
+      <path d="M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script>
+    const header = document.getElementById("header");
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    const backToTop = document.getElementById("backToTop");
+    const heroParallax = document.getElementById("heroParallax");
+    const revealItems = document.querySelectorAll(".reveal");
+    const track = document.getElementById("testimonialTrack");
+    const dots = Array.from(document.querySelectorAll("#sliderDots button"));
+    const prevSlide = document.getElementById("prevSlide");
+    const nextSlide = document.getElementById("nextSlide");
+    const slides = Array.from(document.querySelectorAll(".testimonial-slide"));
+
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function handleScroll() {
+      const scrolled = window.scrollY > 24;
+      header.classList.toggle("scrolled", scrolled);
+      backToTop.classList.toggle("show", window.scrollY > 500);
+
+      const offset = Math.min(window.scrollY * 0.12, 90);
+      heroParallax.style.transform = "scale(1.08) translate3d(0," + offset + "px,0)";
+    }
+
+    function toggleMenu() {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      document.body.style.overflow = isOpen ? "hidden" : "";
+    }
+
+    function closeMenu() {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      document.body.style.overflow = "";
+    }
+
+    function goToSlide(index) {
+      currentSlide = (index + slides.length) % slides.length;
+      track.style.transform = "translateX(-" + (currentSlide * 100) + "%)";
+      dots.forEach((dot, dotIndex) => {
+        dot.classList.toggle("active", dotIndex === currentSlide);
+      });
+    }
+
+    function startSlider() {
+      sliderInterval = window.setInterval(() => {
+        goToSlide(currentSlide + 1);
+      }, 4500);
+    }
+
+    function resetSlider() {
+      window.clearInterval(sliderInterval);
+      startSlider();
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.16 });
+
+    revealItems.forEach((item) => {
+      if (!item.classList.contains("is-visible")) {
+        observer.observe(item);
+      }
+    });
+
+    menuToggle.addEventListener("click", toggleMenu);
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        goToSlide(index);
+        resetSlider();
+      });
+    });
+
+    prevSlide.addEventListener("click", () => {
+      goToSlide(currentSlide - 1);
+      resetSlider();
+    });
+
+    nextSlide.addEventListener("click", () => {
+      goToSlide(currentSlide + 1);
+      resetSlider();
+    });
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.querySelector(".contact-form form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const button = event.currentTarget.querySelector("button");
+      const originalText = button.textContent;
+      button.textContent = "Request Sent";
+      button.disabled = true;
+      window.setTimeout(() => {
+        button.textContent = originalText;
+        button.disabled = false;
+        event.currentTarget.reset();
+      }, 1800);
+    });
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 900) {
+        closeMenu();
+      }
+    });
+
+    handleScroll();
+    goToSlide(0);
+    startSlider();
+  </script>
+</body>
+</html>
